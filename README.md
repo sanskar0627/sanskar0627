@@ -17,6 +17,7 @@
 ---
 ## 🔭 Currently
 
+- `📈 Building ` : [PaperPip](https://paperpip.sanskarshukla.com)  real-time crypto paper trading simulator on live Binance prices ([how it works](https://paperpip.sanskarshukla.com/architecture))
 - `🃏 Building `  : [PokerLLM](https://poker.sanskarshukla.com)  LLM agents playing Texas Hold'em, self-hosted on a VPS
 - `⚙️ Building ` : n8n-style workflow automation engine from scratch
 - `🧩 Next Up  ` : Lovable clone, an AI-powered app builder
